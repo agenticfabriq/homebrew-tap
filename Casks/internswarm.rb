@@ -1,6 +1,6 @@
 cask "internswarm" do
-  version "0.1.0"
-  sha256 "1316406655a988490e4f6cef9b099dd5b18c2c3b85e367f43be87fff0f28e9cf"
+  version "0.1.1"
+  sha256 "8e727277abc194b80d4b3532e337be5bf673666de288e122fd5498834af2c191"
 
   url "https://github.com/agenticfabriq/internswarm/releases/download/v#{version}/InternSwarm_#{version}_aarch64.dmg"
   name "InternSwarm"
